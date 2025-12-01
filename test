@@ -1,0 +1,6 @@
+public enum GameStatus
+{
+	Start = 0,
+	Won = 1,
+	Lost = 2
+}
